@@ -1,0 +1,2 @@
+# Scripts da VPS precisam de fim de linha do Linux, mesmo quando o repositório é baixado no Windows.
+*.sh text eol=lf

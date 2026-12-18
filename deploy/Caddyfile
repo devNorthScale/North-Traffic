@@ -1,0 +1,6 @@
+# Bloco do Painel de Tráfego. O install.sh troca __DOMAIN__ e __PORT__ e ACRESCENTA este bloco ao /etc/caddy/Caddyfile
+# (não apaga o que já existe lá, como o site do app MindRenew). O Caddy emite e renova o certificado HTTPS sozinho.
+__DOMAIN__ {
+	encode gzip
+	reverse_proxy 127.0.0.1:__PORT__
+}

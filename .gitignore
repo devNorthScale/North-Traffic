@@ -155,3 +155,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Painel de Tráfego
+# Banco SQLite e chave que abre os tokens do Meta: nunca vão para o repositório.
+data/
+# O modelo de configuração vai; o .env de verdade não.
+!.env.example
+__pycache__/

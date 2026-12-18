@@ -1,0 +1,19 @@
+{
+  "name": "painel-trafego",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "serve": "node --disable-warning=ExperimentalWarning src/server.ts",
+    "senha": "node --disable-warning=ExperimentalWarning src/cli.ts senha",
+    "sync": "node --disable-warning=ExperimentalWarning src/cli.ts sync",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "fastify": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  }
+}

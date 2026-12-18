@@ -1,0 +1,22 @@
+[Unit]
+Description=Painel de Trafego
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=painel
+Group=painel
+WorkingDirectory=/opt/painel-trafego
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning src/server.ts
+Restart=always
+RestartSec=3
+
+# O serviço só escreve na pasta do banco.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/painel-trafego/data
+
+[Install]
+WantedBy=multi-user.target
